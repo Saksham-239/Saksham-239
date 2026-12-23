@@ -1,4 +1,4 @@
-# Saksham Arora
+<img src="assets/noir-header.svg" alt="Saksham Arora" width="100%">
 
 **Embedded firmware · FPGA/RTL · VLSI · Hardware–software co-design**
 
@@ -19,15 +19,6 @@ ECE undergraduate at VIT Vellore, Class of 2028. I work on real-time firmware, d
 | [**RP2040 Game Engine**](https://github.com/Saksham-239/rp2040-embedded-game-engine) — Bare-metal firmware | ISR-driven scheduling, SSD1306 driver, static memory and frame replay. Two games tested on physical hardware and Wokwi; UF2 releases. |
 | [**Hybrid Audio Amplifier**](https://github.com/Saksham-239/analog-audio-amplifier) — Mixed-signal systems | ESP32 FreeRTOS/I2S audio, gesture sensing, NE5532 tone control and BD139/BD140 Class-AB power stage; bench prototype. |
 | [**Adaptive Attention Controller**](https://github.com/Saksham-239/Adaptive-Deadband-and-Anti-Windup-PI-Control-for-a-Single-Camera-Attention-Monitoring-System) — Control & vision | Asynchronous vision pipelines, finite-state estimation, adaptive deadband and anti-windup PI control. |
-
-## Implementation evidence
-
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/Saksham-239/rca-4bit-cadence-90nm"><img src="https://raw.githubusercontent.com/Saksham-239/rca-4bit-cadence-90nm/main/assets/plots/combined_performance.png" alt="CMOS adder simulation metrics"></a><br><strong>90 nm CMOS</strong> · Schematic-level power and delay comparison</td>
-<td width="50%"><a href="https://github.com/Saksham-239/rp2040-embedded-game-engine"><img src="https://raw.githubusercontent.com/Saksham-239/rp2040-embedded-game-engine/main/images/hardware_setup.png" alt="RP2040 hardware setup"></a><br><strong>RP2040 firmware</strong> · Physical prototype</td>
-</tr>
-</table>
 
 ## Technical stack
 
