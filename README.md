@@ -1,4 +1,4 @@
-<img src="assets/noir-header.svg" alt="Saksham Arora" width="100%">
+<img src="assets/signal-field.svg" alt="Saksham Arora" width="100%">
 
 **Embedded firmware · FPGA/RTL · VLSI · Hardware–software co-design**
 
