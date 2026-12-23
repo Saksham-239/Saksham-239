@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+<title id="title">Saksham Arora</title>
+<desc id="desc">Neo-noir charcoal banner with a stylized integrated circuit and illuminated copper and cyan traces.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="0.65"><stop stop-color="#080c13"/><stop offset=".56" stop-color="#101721"/><stop offset="1" stop-color="#1b111b"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#26687a" stop-opacity=".28"/><stop offset="1" stop-color="#26687a" stop-opacity="0"/></radialGradient>
+  <radialGradient id="red"><stop stop-color="#d45853" stop-opacity=".20"/><stop offset="1" stop-color="#d45853" stop-opacity="0"/></radialGradient>
+  <linearGradient id="metal" x2="1" y2="1"><stop stop-color="#263543"/><stop offset=".5" stop-color="#111824"/><stop offset="1" stop-color="#35212a"/></linearGradient>
+  <linearGradient id="edge"><stop stop-color="#61aeb8"/><stop offset="1" stop-color="#a74d52"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#839bad" stroke-opacity=".07"/></pattern>
+  <clipPath id="clip"><rect width="1200" height="280" rx="12"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="280" fill="url(#bg)"/>
+<rect x="545" width="655" height="280" fill="url(#grid)"/>
+<ellipse cx="835" cy="133" rx="350" ry="200" fill="url(#glow)"/>
+<ellipse cx="1136" cy="235" rx="300" ry="182" fill="url(#red)"/>
+<path d="M680 0h520v280H575L680 0Z" fill="#0b111b" opacity=".17"/>
+<!-- Routed board traces, intentionally abstract rather than a real circuit -->
+<g fill="none" stroke-width="1.25" stroke-linejoin="round">
+  <g stroke="#426c7b" opacity=".72">
+    <path d="M601 0v42l42 42h107l36 36h49"/>
+    <path d="M641 0v32l36 36h86l41 41h31"/>
+    <path d="M570 84h70l36 36h77l32 32h50"/>
+    <path d="M620 280v-46l38-38h98l39-39h40"/>
+    <path d="M663 280v-20l34-34h76l40-40h22"/>
+    <path d="M884 80V30l30-30M900 80V48l48-48M923 80V63l63-63"/>
+    <path d="M940 80l24-24h68l56-56"/>
+  </g>
+  <g stroke="#9c525b" opacity=".65">
+    <path d="M1000 112h53l52-52h95"/>
+    <path d="M1000 128h72l48-48h80"/>
+    <path d="M1000 159h76l53 53h71"/>
+    <path d="M1000 175h55l70 70h75"/>
+    <path d="M916 200v38l42 42M935 200v25l55 55M950 200l29 29h38l51 51"/>
+  </g>
+  <path d="M642 188h103l44-44h46" stroke="#7bced2" stroke-width="2" opacity=".85"/>
+  <path d="M1000 143h79l43 43h78" stroke="#db7876" stroke-width="2" opacity=".85"/>
+</g>
+<g fill="#101721" stroke="#6ea6af" stroke-width="1.5">
+  <circle cx="642" cy="188" r="4"/><circle cx="570" cy="84" r="3"/><circle cx="620" cy="234" r="3"/><circle cx="641" cy="32" r="3"/><circle cx="763" cy="68" r="3"/>
+</g>
+<g fill="#13141c" stroke="#c27072" stroke-width="1.4">
+  <circle cx="1079" cy="143" r="3"/><circle cx="1105" cy="60" r="3"/><circle cx="1125" cy="245" r="3"/><circle cx="1017" cy="229" r="3"/>
+</g>
+<!-- Integrated circuit package and pin field -->
+<rect x="824" y="69" width="187" height="143" rx="9" fill="#03060b" opacity=".68"/>
+<g stroke="#7897a3" stroke-width="2" opacity=".78"><path d="M847 80V68M847 200v12"/><path d="M864 80V68M864 200v12"/><path d="M881 80V68M881 200v12"/><path d="M898 80V68M898 200v12"/><path d="M915 80V68M915 200v12"/><path d="M932 80V68M932 200v12"/><path d="M949 80V68M949 200v12"/><path d="M966 80V68M966 200v12"/><path d="M983 80V68M983 200v12"/><path d="M835 97h-12M1000 97h12"/><path d="M835 114h-12M1000 114h12"/><path d="M835 131h-12M1000 131h12"/><path d="M835 148h-12M1000 148h12"/><path d="M835 165h-12M1000 165h12"/><path d="M835 182h-12M1000 182h12"/></g>
+<rect x="835" y="80" width="165" height="120" rx="5" fill="url(#metal)" stroke="url(#edge)" stroke-width="1.5"/>
+<rect x="848" y="93" width="139" height="94" rx="2" fill="#080e17" stroke="#536370" stroke-opacity=".8"/>
+<rect x="862" y="107" width="111" height="66" rx="2" fill="#111c27" stroke="#46616f"/>
+<g fill="#34515e" opacity=".9"><rect x="867" y="112" width="8" height="7" rx=".8"/><rect x="867" y="123" width="8" height="7" rx=".8"/><rect x="867" y="134" width="8" height="7" rx=".8"/><rect x="867" y="145" width="8" height="7" rx=".8"/><rect x="867" y="156" width="8" height="7" rx=".8"/><rect x="878" y="112" width="8" height="7" rx=".8"/><rect x="878" y="123" width="8" height="7" rx=".8"/><rect x="878" y="134" width="8" height="7" rx=".8"/><rect x="878" y="145" width="8" height="7" rx=".8"/><rect x="878" y="156" width="8" height="7" rx=".8"/><rect x="889" y="112" width="8" height="7" rx=".8"/><rect x="889" y="123" width="8" height="7" rx=".8"/><rect x="889" y="134" width="8" height="7" rx=".8"/><rect x="889" y="145" width="8" height="7" rx=".8"/><rect x="889" y="156" width="8" height="7" rx=".8"/><rect x="900" y="112" width="8" height="7" rx=".8"/><rect x="900" y="123" width="8" height="7" rx=".8"/><rect x="900" y="134" width="8" height="7" rx=".8"/><rect x="900" y="145" width="8" height="7" rx=".8"/><rect x="900" y="156" width="8" height="7" rx=".8"/><rect x="911" y="112" width="8" height="7" rx=".8"/><rect x="911" y="123" width="8" height="7" rx=".8"/><rect x="911" y="134" width="8" height="7" rx=".8"/><rect x="911" y="145" width="8" height="7" rx=".8"/><rect x="911" y="156" width="8" height="7" rx=".8"/><rect x="922" y="112" width="8" height="7" rx=".8"/><rect x="922" y="123" width="8" height="7" rx=".8"/><rect x="922" y="134" width="8" height="7" rx=".8"/><rect x="922" y="145" width="8" height="7" rx=".8"/><rect x="922" y="156" width="8" height="7" rx=".8"/><rect x="933" y="112" width="8" height="7" rx=".8"/><rect x="933" y="123" width="8" height="7" rx=".8"/><rect x="933" y="134" width="8" height="7" rx=".8"/><rect x="933" y="145" width="8" height="7" rx=".8"/><rect x="933" y="156" width="8" height="7" rx=".8"/><rect x="944" y="112" width="8" height="7" rx=".8"/><rect x="944" y="123" width="8" height="7" rx=".8"/><rect x="944" y="134" width="8" height="7" rx=".8"/><rect x="944" y="145" width="8" height="7" rx=".8"/><rect x="944" y="156" width="8" height="7" rx=".8"/><rect x="955" y="112" width="8" height="7" rx=".8"/><rect x="955" y="123" width="8" height="7" rx=".8"/><rect x="955" y="134" width="8" height="7" rx=".8"/><rect x="955" y="145" width="8" height="7" rx=".8"/><rect x="955" y="156" width="8" height="7" rx=".8"/></g>
+<path d="M867 145h33v-22h22v33h44" fill="none" stroke="#73c9cc" stroke-width="1.6"/>
+<path d="M878 112v11h33v44h22v-22h33" fill="none" stroke="#bf6c72" stroke-width="1.6"/>
+<circle cx="844" cy="89" r="2.5" fill="#b5d3d9"/>
+<!-- Quiet, high-contrast typography -->
+<path d="M62 63v154" stroke="#7ec5c8" stroke-width="2"/>
+<text x="88" y="131" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" letter-spacing="-2" fill="#e8eef2">SAKSHAM</text>
+<text x="87" y="197" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" letter-spacing="-2" fill="#e8eef2">ARORA</text>
+<path d="M88 220h138" stroke="#ac5f65" stroke-width="2"/>
+<path d="M0 279H1200" stroke="#4c5d6c" stroke-opacity=".55"/>
+</g>
+</svg>
